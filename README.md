@@ -48,7 +48,7 @@ CH-MGR  Manager chair  (same structure with leather and armrests)
 
 Follow the sheets in this order:
 
-1. `دليل` – Guide: what each sheet answers, five practice exercises, and steps to adapt the model
+1. `Guide` – Guide: what each sheet answers, five practice exercises, and steps to adapt the model
 2. `Items` – master data: Make/Buy, lead time, lot size, safety stock, on hand, unit cost
 3. `BOM` – parent, component, quantity per unit, scrap %
 4. `Demand` – forecast and confirmed customer orders per week
